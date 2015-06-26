@@ -3,5 +3,5 @@ GPBe is property of Correios do Brasil SA.
 
 Run rake import task to generate a new ceps.yaml file.
 
-  rake ceps:import <file>
-  rake ceps:import dbgpbe.mdb
+    rake ceps:import <file>
+    rake ceps:import dbgpbe.mdb
